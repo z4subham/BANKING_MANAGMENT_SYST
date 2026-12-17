@@ -8,7 +8,7 @@ public class BankingApp {
     private static final String url =
             "jdbc:mysql://127.0.0.1:3306/banking_system";
     private static final String username = "root";
-    private static final String password = "YOUR_PASSWORD";
+    private static final String password = "DB_PASSWORD";
 
     public static void main(String[] args) {
         try {
